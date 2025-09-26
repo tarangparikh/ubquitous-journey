@@ -1,0 +1,28 @@
+Task,Owner,Developer Target Date,Management Target Date
+"Framework Setup (Factory Pattern Base, Service Contracts, Boilerplate, Staging + Result Table Schema Design)",Tarang & Saurabh,Sept 27–30,Oct 2
+Code Review + Align on framework & schema,Saurabh,Sept 30,Oct 3
+Verification Service – Occurrence Data,Tarang,Oct 1,Oct 4
+Verification Service – Discovery Date,Saurabh,Oct 1,Oct 4
+Verification Service – Amount,Tarang,Oct 3,Oct 6
+Verification Service – Accounting Date,Saurabh,Oct 3,Oct 6
+Verification Service – Accounting Number,Tarang,Oct 7,Oct 9
+Verification Service – Legal Reserve,Saurabh,Oct 7,Oct 9
+Verification Service – Legal Entity,Tarang,Oct 9,Oct 11
+Staging Service (Insert & Retrieve),Saurabh,Oct 10,Oct 13
+"Processing Service (Run Verifications, Write to Result Table)",Tarang,Oct 11,Oct 14
+Internal Buffer / Code Review / Fix Round 1,Both,Oct 14–16,Oct 17–18
+Backend API for Report (fetch from Result Table),Saurabh,Oct 15,Oct 19
+UI Report Integration (extend existing report),Tarang,Oct 17,Oct 21
+Enhance GS AI API Client – Conversation Mgmt,Saurabh,Oct 17,Oct 21
+Enhance GS AI API Client – Upload Doc + Ask Qs,Tarang,Oct 18,Oct 22
+UI Enhancements – Show Vision Model Validation,Saurabh,Oct 21,Oct 24
+Integration Testing Round 1 (end-to-end run),Both,Oct 22–24,Oct 25–28
+Buffer + Bug Fixing Sprint,Both,Oct 25–27,Oct 29–30
+Dev Complete (internal),-,Oct 27,Oct 30
+"UAT Prep (Deployment, Scripts, Docs)",Tarang,Oct 28–29,Oct 31–Nov 1
+UAT Round 1 (User Feedback),Users,Nov 1–5,Nov 2–6
+Bug Fixing from UAT Round 1,Both,Nov 6–8,Nov 7–9
+UAT Round 2 (Re-test),Users,Nov 9–11,Nov 10–12
+"Final Fixes & PROD Readiness (deployment guide, smoke test plan)",Both,Nov 12–13,Nov 13
+Prod Deployment Dry Run,Both,Nov 14,Nov 14
+Go-Live,-,Nov 15,Nov 15
